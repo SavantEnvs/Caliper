@@ -1,0 +1,7 @@
+[
+{"min#aggregate.slot":0,"sum#sum#time.duration":0.000538},
+{"path":"main","min#aggregate.slot":1,"sum#sum#time.duration":0.000135},
+{"path":"main/init","min#aggregate.slot":2,"sum#sum#time.duration":0.000015},
+{"path":"main/mainloop","min#aggregate.slot":3,"sum#sum#time.duration":0.000065},
+{"path":"main/mainloop/foo","min#aggregate.slot":4,"sum#sum#time.duration":0.000622}
+]

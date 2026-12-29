@@ -1,0 +1,5 @@
+sum#sum#time.duration=0.000538,min#aggregate.slot=0
+region=main,sum#sum#time.duration=0.000135,min#aggregate.slot=1
+region=main/init,sum#sum#time.duration=0.000015,min#aggregate.slot=2
+loop=mainloop,region=main,sum#sum#time.duration=0.000065,min#aggregate.slot=3
+loop=mainloop,region=main/foo,sum#sum#time.duration=0.000622,min#aggregate.slot=4

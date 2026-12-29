@@ -1,0 +1,19 @@
+Number of records
+Total          Nodes          Snapshots
+34             29             5              
+
+Number of elements
+Total          Nodes          Tree refs      Direct val
+140            116            4              20             
+
+Data size (est.)
+Total          Nodes          Snapshots
+1.02051KiB     1013           32             
+
+Elements/snapshot
+Min            Max            Average
+4              5              4.8            
+
+Attributes referenced in snapshot records
+Total          Average        Refs/Elem
+18             3.6            0.128571       

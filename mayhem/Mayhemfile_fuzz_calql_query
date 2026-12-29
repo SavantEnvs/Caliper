@@ -1,0 +1,9 @@
+project: savantenvs/Caliper
+target: fuzz_calql_query
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_calql_query/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_calql_query
+    libfuzzer: true
+    timeout: 10

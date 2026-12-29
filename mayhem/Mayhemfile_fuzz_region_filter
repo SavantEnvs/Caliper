@@ -1,0 +1,9 @@
+project: savantenvs/Caliper
+target: fuzz_region_filter
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_region_filter/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_region_filter
+    libfuzzer: true
+    timeout: 10

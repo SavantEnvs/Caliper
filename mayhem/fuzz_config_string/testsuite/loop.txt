@@ -1,0 +1,1 @@
+loop-report(iteration_interval=10,timeseries.maxrows=5),sample-report(sample.frequency=100)

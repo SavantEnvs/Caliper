@@ -1,0 +1,9 @@
+project: savantenvs/Caliper
+target: fuzz_config_string
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_config_string/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_config_string
+    libfuzzer: true
+    timeout: 10

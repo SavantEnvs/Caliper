@@ -1,0 +1,4 @@
+count=1,max#min#aggregate.slot=0
+region=main,count=2,max#min#aggregate.slot=3
+region=main/init,count=1,max#min#aggregate.slot=2
+region=main/foo,count=1,max#min#aggregate.slot=4
